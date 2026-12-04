@@ -17,7 +17,7 @@ pipeline {
 
         stage('Docker Build') {
             steps {
-                sh 'docker build -t front-end .'
+                sh 'docker build -t front-end ./frontend'
             }
         }
 
