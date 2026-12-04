@@ -30,7 +30,6 @@ pipeline {
                     docker rm -f front-end-container || true
                     docker run -d \
                     --name front-end-container \
-                    --network connection \
                     -p 5173:5173 \
                     front-end
                 '''
